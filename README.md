@@ -83,7 +83,7 @@ Once the server is running, open your browser and navigate to `http://localhost:
 
 ### 🔗 Ready to explore the latest trends?
 
-[![Launch Explorer](https://img.shields.io/badge/🔎_LAUNCH_EXPLORER-2b5876?style=for-the-badge&logoColor=white)](https://share.google/3MqfevZSGyOWimezg)
+[![Launch Explorer](https://img.shields.io/badge/🔎_LAUNCH_EXPLORER-2b5876?style=for-the-badge&logoColor=white)](https://share.google/2ywXMuq8b4nlWvbhI)
 
 </div>
 
@@ -93,7 +93,7 @@ Once the server is running, open your browser and navigate to `http://localhost:
 
 ### ⚙️ Need a detailed setup walkthrough?
 
-[![View Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-4e4376?style=for-the-badge&logoColor=white)](https://share.google/3MqfevZSGyOWimezg)
+[![View Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-4e4376?style=for-the-badge&logoColor=white)](https://share.google/2ywXMuq8b4nlWvbhI)
 
 </div>
 
@@ -131,7 +131,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start exploring your data today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-E91E63?style=for-the-badge&logoColor=white)](https://share.google/3MqfevZSGyOWimezg)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-E91E63?style=for-the-badge&logoColor=white)](https://share.google/2ywXMuq8b4nlWvbhI)
 
 <sub>Crafted with precision and ❤️ by the Sebok Latest Explorer community</sub>
 
